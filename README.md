@@ -1,0 +1,1 @@
+QMK keymap for GMMK2 p96 ISO keyboard
